@@ -168,14 +168,12 @@ def fetch_poster(movie_id):
     )
 
     data = response.json()
-
     poster_path = data.get('poster_path')
 
     if poster_path:
         return "https://image.tmdb.org/t/p/w500" + poster_path
 
     return "https://placehold.co/500x750?text=No+Poster"
-
 
 
 
